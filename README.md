@@ -6,7 +6,7 @@ I started coding about 2 years ago with YouTube videos and lectures, and I also 
 
 🔨 Right now I'm building **[IndGig](https://indgig.vercel.app/)**, a milestone-based freelance platform for tech talent in India where clients and freelancers collaborate with escrow protection and clear stages.
 
-🎯 Open to internships and freelance work. Free on weekends, and on weekday evenings after 5 PM.
+🎯 Open to internships and freelance work. Free on weekends, and on weekday evenings after 6 PM IST.
 
 🌐 Portfolio: [vipingupta-portfolio.netlify.app](https://vipingupta-portfolio.netlify.app/)
 💼 LinkedIn: [vipin-gupta-v2718](https://www.linkedin.com/in/vipin-gupta-v2718)
