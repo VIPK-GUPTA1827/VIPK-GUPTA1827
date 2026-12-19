@@ -24,7 +24,7 @@ Self-taught **full-stack developer** from Mumbai, India. I build complete web ap
 | **[InvoiciFly (BillCraft)](https://github.com/VIPK-GUPTA1827/billcraft)** | Offline-first invoicing app with PDF invoices and client records (PWA) | HTML, CSS, JavaScript | [Demo](https://billcraft-nu.vercel.app/) |
 | **[Tiger Fitness](https://a8tiger-fitness.netlify.app/)** | Gym website concept with membership plans, trainer details and a free-trial pass form | HTML, CSS, JavaScript | [Demo](https://a8tiger-fitness.netlify.app/) |
 | **[Binance Trading Bot](https://github.com/VIPK-GUPTA1827/trading_bot)** | Binance Futures **testnet** bot with a backtester and web dashboard. Practice project, no real-money trading | Python, FastAPI | — |
-| **[Taskovia API](https://github.com/VIPK-GUPTA1827/taskovia-api)** | Secure REST API with JWT auth, per-user tasks, admin rule, rate limiting and 15 automated tests | Node.js, Express, MongoDB, Jest | — |
+| **[Taskovia API](https://github.com/VIPK-GUPTA1827/taskovia-api)** | Secure REST API with JWT auth, per-user tasks, admin rules, logout/token revocation, pagination, rate limiting and 26 automated tests | Node.js, Express, MongoDB, Jest, GitHub Actions | — |
 | **[Vortex Custom](https://github.com/VIPK-GUPTA1827/vortex-custom)** | Agency landing page concept with a cost calculator | HTML, CSS, JavaScript | [Demo](https://vortex-custom.netlify.app/) |
 
 ## Tech I use
